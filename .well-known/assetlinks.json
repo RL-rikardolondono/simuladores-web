@@ -7,7 +7,10 @@
    "namespace": "android_app",
    "package_name": "com.skynetgenesis.tabernaculo",
    "sha256_cert_fingerprints": [
-    "91:BB:3C:7B:6E:7F:18:1C:25:7C:08:94:0C:91:B8:52:CD:93:78:11:AC:FF:D6:48:78:15:09:FF:DD:C5:65:23"
+    "91:BB:3C:7B:6E:7F:18:1C:25:7C:08:94:0C:91:B8:52:CD:93:78:11:AC:FF:D6:48:78:15:09:FF:DD:C5:65:23",
+    "9D:4C:4A:75:6D:14:F7:AF:75:D9:D4:14:15:70:FD:6F:FD:EC:22:F0:4E:4B:F3:D7:10:7D:08:1E:7B:6B:6E:AF",
+    "D5:ED:AE:6E:42:1C:0B:C0:59:C0:14:1B:E5:F9:7F:CA:AE:6D:71:BA:3C:18:57:B4:43:5D:C7:38:86:B7:14:4A",
+    "86:6E:36:A3:6A:30:C0:85:C9:59:5C:44:F0:75:A4:77:15:B7:BD:3F:C6:D3:F4:26:3F:9D:CB:14:A5:15:37:3D"
    ]
   }
  },
@@ -19,7 +22,10 @@
    "namespace": "android_app",
    "package_name": "com.skynetgenesis.viajespablo",
    "sha256_cert_fingerprints": [
-    "C8:13:C8:EC:55:FF:90:8A:2A:F5:E5:F1:38:DA:7E:D9:27:3C:31:01:8A:40:02:3F:F2:CE:EB:1D:FF:DD:5E:A7"
+    "C8:13:C8:EC:55:FF:90:8A:2A:F5:E5:F1:38:DA:7E:D9:27:3C:31:01:8A:40:02:3F:F2:CE:EB:1D:FF:DD:5E:A7",
+    "96:E5:ED:4C:0D:7C:B7:7C:6B:80:5C:6E:39:30:F2:84:60:47:3D:58:1C:61:E9:45:12:F2:7A:FA:05:F9:86:1D",
+    "17:77:C5:E6:E1:13:08:20:DE:1F:AB:49:8E:99:13:E5:51:31:D4:28:3D:67:40:8C:34:43:AE:C9:95:EF:37:B0",
+    "B7:A6:9F:47:5B:09:96:D7:2A:88:14:F1:C4:1B:9D:90:44:F1:EB:C4:4F:C7:2C:AE:25:48:81:32:06:57:EE:90"
    ]
   }
  },
@@ -31,7 +37,10 @@
    "namespace": "android_app",
    "package_name": "com.skynetgenesis.lineatiempo",
    "sha256_cert_fingerprints": [
-    "28:10:4B:A5:6D:30:65:D2:F0:6C:16:EF:71:EB:3D:CC:1D:7A:EC:44:28:EF:A7:0D:34:D9:0E:5C:5E:EE:05:31"
+    "28:10:4B:A5:6D:30:65:D2:F0:6C:16:EF:71:EB:3D:CC:1D:7A:EC:44:28:EF:A7:0D:34:D9:0E:5C:5E:EE:05:31",
+    "4A:1B:C7:8A:D9:19:DA:FD:BE:9E:A4:3D:12:BF:3D:17:CE:E1:F5:A2:BB:CE:2D:32:9B:4E:4F:D9:58:2D:D4:C9",
+    "B5:AF:BE:D6:E7:50:B1:64:43:81:41:6E:AD:C6:23:60:C9:30:18:C1:F6:37:13:09:A8:8A:6F:3F:CA:6D:F0:1D",
+    "07:78:8F:4C:D3:DB:64:D7:1B:CF:18:F9:9E:A9:2F:D9:B3:2C:24:23:D2:08:68:DD:DA:78:45:F1:7E:01:CB:A9"
    ]
   }
  },
@@ -43,7 +52,10 @@
    "namespace": "android_app",
    "package_name": "com.skynetgenesis.wittenberg",
    "sha256_cert_fingerprints": [
-    "9B:4D:70:70:CD:A9:11:39:E1:7A:68:5C:B6:4B:04:A9:E4:E9:49:CA:9C:2D:D4:AF:07:42:ED:FC:C2:F9:11:BB"
+    "9B:4D:70:70:CD:A9:11:39:E1:7A:68:5C:B6:4B:04:A9:E4:E9:49:CA:9C:2D:D4:AF:07:42:ED:FC:C2:F9:11:BB",
+    "88:7D:A4:0B:24:06:4C:F7:E3:94:44:3E:65:4E:C2:02:43:87:23:FD:73:5E:34:0E:AA:4D:68:56:F4:CB:7B:D3",
+    "F7:F7:03:DE:F6:84:19:24:09:84:29:F2:E5:2D:F1:CA:11:0E:82:6A:1F:19:8D:6D:1E:7C:7C:2F:7A:AB:9E:E8",
+    "27:C8:C7:2A:D6:FA:C1:03:E2:D1:3C:00:B4:BB:0A:4C:53:E3:30:B1:F3:15:DC:ED:C1:8B:BA:CC:A0:18:C7:EA"
    ]
   }
  }
