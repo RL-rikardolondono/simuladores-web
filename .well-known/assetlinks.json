@@ -34,5 +34,17 @@
     "28:10:4B:A5:6D:30:65:D2:F0:6C:16:EF:71:EB:3D:CC:1D:7A:EC:44:28:EF:A7:0D:34:D9:0E:5C:5E:EE:05:31"
    ]
   }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.skynetgenesis.wittenberg",
+   "sha256_cert_fingerprints": [
+    "9B:4D:70:70:CD:A9:11:39:E1:7A:68:5C:B6:4B:04:A9:E4:E9:49:CA:9C:2D:D4:AF:07:42:ED:FC:C2:F9:11:BB"
+   ]
+  }
  }
 ]
