@@ -1,0 +1,38 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.skynetgenesis.tabernaculo",
+   "sha256_cert_fingerprints": [
+    "91:BB:3C:7B:6E:7F:18:1C:25:7C:08:94:0C:91:B8:52:CD:93:78:11:AC:FF:D6:48:78:15:09:FF:DD:C5:65:23"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.skynetgenesis.viajespablo",
+   "sha256_cert_fingerprints": [
+    "C8:13:C8:EC:55:FF:90:8A:2A:F5:E5:F1:38:DA:7E:D9:27:3C:31:01:8A:40:02:3F:F2:CE:EB:1D:FF:DD:5E:A7"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.skynetgenesis.lineatiempo",
+   "sha256_cert_fingerprints": [
+    "28:10:4B:A5:6D:30:65:D2:F0:6C:16:EF:71:EB:3D:CC:1D:7A:EC:44:28:EF:A7:0D:34:D9:0E:5C:5E:EE:05:31"
+   ]
+  }
+ }
+]
