@@ -1,7 +1,7 @@
 /* Aplicaciones por área y simuladores (23 dic 2026) */
 .areas{display:grid;grid-template-columns:250px minmax(0,1fr);gap:20px 56px;align-items:start}
 .areas-nav{display:grid;position:sticky;top:92px}
-.areas-nav button{font:600 1.02rem/1.25 inherit;font-family:inherit;color:#C9D9E8;background:none;border:0;border-left:3px solid rgba(255,255,255,.16);padding:12px 0 12px 18px;text-align:left;cursor:pointer;min-height:46px}
+.areas-nav button{font-family:inherit;font-weight:600;font-size:1.08rem;line-height:1.25;color:#C9D9E8;background:none;border:0;border-left:3px solid rgba(255,255,255,.16);padding:12px 0 12px 18px;text-align:left;cursor:pointer;min-height:46px}
 .areas-nav button:hover{color:#fff}.areas-nav button[aria-pressed=true]{color:#fff;border-left-color:#4A9BE8}
 .area[hidden]{display:none}.area h3{font-size:1.7rem;margin:0 0 4px}
 .app-fila{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;align-items:center;padding:19px 0;border-top:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none}
